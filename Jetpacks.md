@@ -1,16 +1,6 @@
 Jetpacks are the main feature of the mod, of course! All information about jetpacks is listed here.
 
 
-## Contents
-* Features
-    - Hover Mode
-    - Armor
-    - Particles
-    - Safety
-* Types
-* Configurability
-
-
 ## Features
 Other than the obvious feature (flying), jetpacks can have a few other abilities.
 
