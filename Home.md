@@ -19,6 +19,9 @@ Read more about the mod's features here:
 ## Recipes
 Since pretty much everyone in modded Minecraft uses it anyway, it is encouraged to use [Not Enough Items](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1279956-chickenbones-mods) to look up the recipes for the items in the mod.
 
+## Configuring
+Simply Jetpacks is a very configurable mod. For example, the speed, power usage or energy storage of jetpacks can be changed, but that is not all. Have a look around in the ingame config GUI, or the config file itself, and check out all the things you can actually change in the mod!
+
 ## Credits
 * **Team CoFH** for Thermal Expansion, CoFHLib and the Redstone Flux API
 * **Pathaleon** for early jetpack textures
