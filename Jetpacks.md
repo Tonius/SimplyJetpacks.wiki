@@ -1,15 +1,30 @@
 Jetpacks are the main feature of the mod, of course! All information about jetpacks is listed here.
 
+
 ## Contents
 * Features
 * Tiers
+* Configurability
+
 
 ## Features
-Other than the obvious feature (flying), jetpacks can have a few other abilities.  
-  
-### Upgrading
-Jetpacks can be upgraded into higher tiers. In fact, this must be done to get the higher tiers at all. Stored, enchantments, custom names or other things will be saved when doing so.  
-  
+Other than the obvious feature (flying), jetpacks can have a few other abilities.
+
 ### Hover Mode
 Jetpacks can be set to be in hover mode. By default, jetpacks let users fly upwards fast and allow them to freefall. In hover mode, users can't freefall, but instead slowly descend. Flying upwards is also slower in hover mode.  
 Higher tier jetpacks descend more slowly. By sneaking, useres can avoid this to descend faster.
+
+### Armor
+Jetpacks may be armored using armor plating, to provide protection like a proper chestplate. Higher tier jetpacks have better protection values, but also require armor plating that is made from more expensive materials.
+
+### Particles
+It is possible to change what particle type a jetpack emits, using particle customizers. Currently there are four possible particle types: default (flames and smoke), no particles, smoke only and rainbow smoke.
+
+### Safety
+Higher tier jetpacks will save their users from falling to death. By default, the Reinforced Jetpack and anything better than that can do this. These jetpacks will also save their users from falling into the void. Note that lower tier jetpacks will NOT do this, unless configured otherwise!
+
+
+## Tiers
+Currently, there are seven different jetpacks in the mod.
+
+## Configurability
