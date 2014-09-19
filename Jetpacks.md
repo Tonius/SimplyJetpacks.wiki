@@ -1,10 +1,10 @@
 Jetpacks are the main feature of the mod, of course! All information about jetpacks is listed here.
 
-### Contents
+## Contents
 * Features
 * Tiers
 
-### Features
+## Features
 Other than the obvious feature (flying), jetpacks can have a few other abilities.  
   
 **Upgrading**  
