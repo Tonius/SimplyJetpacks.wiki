@@ -52,5 +52,3 @@ As it name suggests, only available in creative mode. It is very similar to the 
 
 ### Tuberous Jetpack
 A makeshift potato-powered jetpack. It's cheaper than the Leadstone Jetpack, but it has a little disadvantage...
-
-## Configurability
