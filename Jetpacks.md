@@ -7,7 +7,7 @@ Jetpacks are the main feature of the mod, of course! All information about jetpa
     - Armor
     - Particles
     - Safety
-* Tiers
+* Types
 * Configurability
 
 
@@ -28,7 +28,22 @@ It is possible to change what particle type a jetpack emits, using particle cust
 Higher tier jetpacks will save their users from falling to death. By default, the Reinforced Jetpack and anything better than that can do this. These jetpacks will also save their users from falling into the void. Note that lower tier jetpacks will NOT do this, unless configured otherwise!
 
 
-## Tiers
+## Types
 Currently, there are seven different jetpacks in the mod.
+
+### Leadstone Jetpack
+
+### Hardened Jetpack
+
+### Reinforced Jetpack
+
+### Resonant Jetpack
+
+### Flux-Infused JetPlate
+
+### Creative Jetpack
+
+### Tuberous Jetpack
+
 
 ## Configurability
