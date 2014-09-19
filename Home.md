@@ -1,1 +1,1 @@
-Welcome to the SimplyJetpacks wiki!
+![](https://github.com/Tonius/SimplyJetpacks/wiki/images/logo.png)
