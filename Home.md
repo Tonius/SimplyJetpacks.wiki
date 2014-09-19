@@ -6,13 +6,18 @@ This is the official and up-to-date source of information for the Minecraft mod 
 ## What is Simply Jetpacks?
 Simply Jetpacks is a small addon to the mod [Thermal Expansion](http://teamcofh.com/), and adds jetpacks that can be used to fly. The jetpacks are powered by Redstone Flux, a type of energy that is used in various mods today. Other than jetpacks, Simply Jetpacks adds flux packs and the powerful Flux-Infused JetPlate.
 
+## Modpacks
+Modpack developers are free to include Simply Jetpacks into any modpack they want.
+
 ## Wiki Pages
 Read more about the mod's features here:
 * Jetpacks
 * Flux Packs
 * Controls
 * HUD
-* Recipes
+
+## Recipes
+Since pretty much everyone in modded Minecraft uses it anyway, it is encouraged to use [Not Enough Items](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1279956-chickenbones-mods) to look up the recipes for the items in the mod.
 
 ## Credits
 * **Team CoFH** for Thermal Expansion, CoFHLib and the Redstone Flux API
