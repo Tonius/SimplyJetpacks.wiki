@@ -11,7 +11,7 @@ Modpack developers are free to include Simply Jetpacks into any modpack they wan
 
 ## Wiki Pages
 Read more about the mod's features here:
-* Jetpacks
+* [Jetpacks](wiki/Jetpacks)
 * Flux Packs
 * Controls
 * HUD
