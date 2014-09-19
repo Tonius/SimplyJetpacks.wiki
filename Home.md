@@ -14,7 +14,6 @@ Read more about the mod's features here:
 * [Jetpacks](wiki/Jetpacks)
 * [Flux Packs](wiki/Flux-Packs)
 * [Controls](wiki/Controls)
-* [HUD](wiki/HUD)
 
 ## Recipes
 Since pretty much everyone in modded Minecraft uses it anyway, it is encouraged to use [Not Enough Items](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1279956-chickenbones-mods) to look up the recipes for the items in the mod.
