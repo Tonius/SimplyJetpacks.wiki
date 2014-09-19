@@ -1,4 +1,4 @@
-Flux Packs are a secondary feature of the mod, and basically Thermal Expansion Energy Cells worn as armor. They are a special kind of chestplate that will charge RF-powered items that are worn as armor or are currently held in the user's hand.  
+Flux Packs are a secondary feature of the mod, and are basically Thermal Expansion Energy Cells worn as armor. They are a special kind of chestplate that will charge RF-powered items that are worn as armor or are currently held in the user's hand.  
 Flux Packs can be [armored the same way jetpacks can](wiki/Jetpacks#armor).
 
 ## Types
