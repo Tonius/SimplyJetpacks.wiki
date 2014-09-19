@@ -1,4 +1,4 @@
-![](https://github.com/Tonius/SimplyJetpacks/wiki/images/logo.png)  
+![](images/logo.png)  
   
 ## Welcome to the Simply Jetpacks Wiki!
 This is the official and up-to-date source of information for the Minecraft mod Simply Jetpacks.
