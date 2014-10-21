@@ -4,7 +4,7 @@
 This is the official and up-to-date source of information for the Minecraft mod Simply Jetpacks.
 
 ## What is Simply Jetpacks?
-Simply Jetpacks is a small addon to either [Thermal Expansion](http://teamcofh.com/), [Ender IO](http://enderio.com/) or both. It adds jetpacks that can be used to fly. The jetpacks are powered by Redstone Flux, a type of energy that is used in many mods today. Other than jetpacks, Simply Jetpacks adds flux packs and the powerful Flux-Infused JetPlate.
+Simply Jetpacks is a small addon to either [Thermal Expansion](http://teamcofh.com/), [Ender IO](http://enderio.com/) or both. It adds jetpacks that can be used to fly. The jetpacks are powered by Redstone Flux, a type of energy that is used in many mods today. Other than jetpacks, Simply Jetpacks adds flux packs and the powerful JetPlates.
 
 ## Modpacks
 Modpack developers are free to include Simply Jetpacks into any modpack they want.
