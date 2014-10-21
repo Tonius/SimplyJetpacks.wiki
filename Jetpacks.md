@@ -21,21 +21,20 @@ Higher tier jetpacks will save their users from falling to death. By default, th
 ## Types
 Currently, there are seven different jetpacks in the mod.
 
-### Leadstone Jetpack
+### Tier 1 Jetpack (Leadstone / Conductive Iron)
 A low-tier, cheap jetpack that is available early-game. It is not very fast, and doesn't last very long. Still, it's better than no flight at all.
 
-### Hardened Jetpack
-An upgrade to the Leadstone Jetpack. It is slightly faster and lasts a bit longer than the previous tier. It's available soon after the Leadstone Jetpack.
+### Tier 2 Jetpack (Hardened / Electrical Steel)
+An upgrade to the Tier 1 Jetpack. It is slightly faster and lasts a bit longer than the previous tier. It's available soon after the Leadstone Jetpack.
 
-### Reinforced Jetpack
+### Tier 3 Jetpack (Reinforced / Energetic)
 A significant improvement over the last two tiers. It flies a lot faster and lasts quite a bit longer. The flight is also a lot easier to control.
 
-### Resonant Jetpack
-The best regular jetpack available in survival mode. It is even faster than the Reinforced Jetpack, lasts for a very long time before needing a recharge and is very easy to control, to a point that it could be considered close to creative flight.
+### Tier 4 Jetpack (Resonant / Vibrant)
+The best regular jetpack available in survival mode. It is even faster than the Tier 3 Jetpack, lasts for a very long time before needing a recharge and is very easy to control, to a point that it could be considered close to creative flight.
 
-### Flux-Infused JetPlate
-**Only available when [Redstone Arsenal](http://www.teamcofh.com/) is installed!**  
-Not a regular jetpack, but a combination of an armored Resonant Jetpack, an armored Resonant Flux Pack and a Flux-Infused Chestplate. Because of this, it offers flight, charging and a very good armor value. The flight is also even more stable than the Resonant Jetpack. Idle descent is completely nonexistent with this item, making flying with it almost exactly the same as creative flight, if not arguably better.
+### JetPlate (Flux-Infused / Dark Soularium)
+Not a regular jetpack, but a combination of an armored Tier 4 Jetpack and an armored Tier 4 Flux Pack and a Flux-Infused Chestplate with added armor. Because of this, it offers flight, charging and a very good armor value. The flight is also even more stable than the Tier 4 Jetpack. Idle descent is completely nonexistent with this item, making flying with it almost exactly the same as creative flight, if not arguably better.
 
 ### Creative Jetpack
 As it name suggests, only available in creative mode. It is very similar to the Flux-Infused JetPlate, but it will never run out of power.
