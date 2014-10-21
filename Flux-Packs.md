@@ -14,4 +14,4 @@ A slight improvement over the first tier. Charges items quicker, and stores a bi
 A much better flux pack than the previous two. Charges items quite quickly, and stores a good amount of power. Its stats are quite similar to Thermal Expansion's Redstone Energy Cell.
 
 ### Tier 4 Flux Pack (Resonant / Octadic)
-The highest tier tier. Slowly charges items, and doesn't store that much. Its stats are quite similar to Thermal Expansion's Resonant Energy Cell. It can be used to create a [JetPlate](Jetpacks#jetplate).
+The highest tier tier. Slowly charges items, and doesn't store that much. Its stats are quite similar to Thermal Expansion's Resonant Energy Cell. It can be used to create a [JetPlate](Jetpacks#jetplate-flux-infused--dark-soularium).
