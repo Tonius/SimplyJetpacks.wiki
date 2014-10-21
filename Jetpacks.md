@@ -37,7 +37,7 @@ The best regular jetpack available in survival mode. It is even faster than the 
 Not a regular jetpack, but a combination of an armored Tier 4 Jetpack and an armored Tier 4 Flux Pack with added armor. Because of this, it offers flight, charging and a very good armor value. The flight is also even more stable than the Tier 4 Jetpack. Idle descent is completely nonexistent with this item, making flying with it almost exactly the same as creative flight, if not arguably better.
 
 ### Creative Jetpack
-As it name suggests, only available in creative mode. It is very similar to the Flux-Infused JetPlate, but it will never run out of power.
+As it name suggests, only available in creative mode. It is very similar to JetPlates, but it will never run out of power.
 
 ### Tuberous Jetpack
 A makeshift potato-powered jetpack. It's cheaper than the Tier 1 Jetpack, but it has a little disadvantage...
