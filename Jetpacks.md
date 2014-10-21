@@ -34,7 +34,7 @@ A significant improvement over the last two tiers. It flies a lot faster and las
 The best regular jetpack available in survival mode. It is even faster than the Tier 3 Jetpack, lasts for a very long time before needing a recharge and is very easy to control, to a point that it could be considered close to creative flight.
 
 ### JetPlate (Flux-Infused / Dark Soularium)
-Not a regular jetpack, but a combination of an armored Tier 4 Jetpack and an armored Tier 4 Flux Pack and a Flux-Infused Chestplate with added armor. Because of this, it offers flight, charging and a very good armor value. The flight is also even more stable than the Tier 4 Jetpack. Idle descent is completely nonexistent with this item, making flying with it almost exactly the same as creative flight, if not arguably better.
+Not a regular jetpack, but a combination of an armored Tier 4 Jetpack and an armored Tier 4 Flux Pack with added armor. Because of this, it offers flight, charging and a very good armor value. The flight is also even more stable than the Tier 4 Jetpack. Idle descent is completely nonexistent with this item, making flying with it almost exactly the same as creative flight, if not arguably better.
 
 ### Creative Jetpack
 As it name suggests, only available in creative mode. It is very similar to the Flux-Infused JetPlate, but it will never run out of power.
