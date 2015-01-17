@@ -27,6 +27,7 @@ Simply Jetpacks is a very configurable mod. For example, the speed, power usage 
 * **Pathaleon** for early jetpack textures
 * **sk89q** for the logo and advice from an experienced programmer
 * **Cybercat and dand0** for providing a jetpack 3D model
+* **nabijaczleweli** for helping me with jetpack sounds
 * **The CoFH beta testers** for helping me test the mod for 1.7.10 and doing some suggestions
 * **MrKevba** for potatoes
 * The Forge team for the Forge API, Mojang for Minecraft, etc.
